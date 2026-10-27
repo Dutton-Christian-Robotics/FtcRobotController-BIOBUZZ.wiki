@@ -2,30 +2,37 @@
 
 | HardwareMap Name | Direction | Plugged Into |
 | -----------------| --------- | ------------ |
-| drivetrain_motor_back_left | FORWARD | CH-0 |
-| drivetrain_motor_front_left | FORWARD | CH-1 |
-| drivetrain_motor_front_right | REVERSE | CH-2 |
-| drivetrain_motor_back_right | REVERSE | CH-3 |
+| drivetrain_motor_back_left | FORWARD | CH-m0 |
+| drivetrain_motor_front_left | FORWARD | CH-m1 |
+| drivetrain_motor_front_right | REVERSE | CH-m2 |
+| drivetrain_motor_back_right | REVERSE | CH-m3 |
 
-## Intake
+## Intake (Colin)
 | HardwareMap Name | Direction | Plugged Into |
 | -----------------| --------- | ------------ |
-| intake_motor | FORWARD | EH-0 |
+| intake_motor | FORWARD | EH-m0 |
 
-## Shooter
+## Shooter (Sam)
 | HardwareMap Name | Direction | Plugged Into |
 | -----------------| --------- | ------------ |
-| shooter_lift_motor | REVERSE | EH-1 |
-| shooter_motor_left | REVERSE | EH-3 |
-| shooter_motor_right | FORWARD | EH-2 |
+| shooter_lift_motor | REVERSE | EH-m1 |
+| shooter_motor_left | REVERSE | EH-m3 |
+| shooter_motor_right | FORWARD | EH-m2 |
+
+## Proboscis (Royce)
+| HardwareMap Name | Direction | Plugged Into |
+| -----------------| --------- | ------------ |
+| proboscis_servo_left | n/a | EH-s1 ? |
+| proboscis_servo_right | n/a | EH-s0 ? |
+
+## Gate
+| HardwareMap Name | Direction | Plugged Into |
+| -----------------| --------- | ------------ |
+| gate_servo_left | n/a | ? |
+| gate_servo_right | n/a | ? |
+
 
 ## Effects
 | HardwareMap Name | Direction | Plugged Into |
 | -----------------| --------- | ------------ |
 | ? | n/a | ? |
-
-
-## System Assignments
-- Intake = Colin
-- Harvester = Royce
-- Shooter = Sam
