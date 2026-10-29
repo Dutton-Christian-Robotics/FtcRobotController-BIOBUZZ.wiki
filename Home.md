@@ -28,8 +28,8 @@
 ## Gate
 | HardwareMap Name | Direction | Plugged Into |
 | -----------------| --------- | ------------ |
-| gate_servo_left | n/a | ? |
-| gate_servo_right | n/a | ? |
+| gate_servo_left | n/a | EH-s5 |
+| gate_servo_right | n/a | EH-s4 |
 
 
 ## Effects
