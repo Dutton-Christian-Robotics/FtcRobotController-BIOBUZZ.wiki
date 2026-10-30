@@ -28,8 +28,8 @@
 ## Gate
 | HardwareMap Name | Direction | Plugged Into |
 | -----------------| --------- | ------------ |
-| gate_servo_left | n/a | EH-s5 |
-| gate_servo_right | n/a | EH-s4 |
+| gate_servo_left | 0 = outtake, .475 = block, 1 = shoot | EH-s5 |
+| gate_servo_right | 0 = shoot, .475 = block, 1 = outtake | EH-s4 |
 
 
 ## Effects
