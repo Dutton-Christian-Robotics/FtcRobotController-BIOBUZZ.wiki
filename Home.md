@@ -22,7 +22,7 @@
 ## Proboscis (Royce)
 | HardwareMap Name | Direction | Plugged Into |
 | -----------------| --------- | ------------ |
-| proboscis_servo_left | n/a | CH-s1 ? |
+| proboscis_servo_left | + is in | CH-s1 ? |
 | proboscis_servo_right | n/a | CH-s0 ? |
 
 ## Gate
