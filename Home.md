@@ -35,4 +35,4 @@
 ## Effects
 | HardwareMap Name | Direction | Plugged Into |
 | -----------------| --------- | ------------ |
-| effects_leds | n/a | ? |
+| effects_leds | n/a | EH-s0 |
